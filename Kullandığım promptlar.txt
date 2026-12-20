@@ -1,0 +1,52 @@
+Hocam merhaba,
+Proje Unity 6.6 (6000.6.4f1) - 2D URP ile geliştirildi, Active Input Handling ayarı "Both" olarak bırakıldı.
+- Açılacak sahne: Assets/Scenes/SampleScene.unity
+- Kontroller: A/D veya Sol-Sağ Ok (hareket), Space (ateş), 1-2-3 (açılan mermiler arası geçiş)
+- Mermi kuralı: Tip 1 (düz) ile başlar. 3 düşman öldürülünce Tip 2 (dalgalı), 7 düşman öldürülünce Tip 3 (hızlanan ve delen ağır mermi) otomatik açılır; açılanlar arasında 1-2-3 ile geçiş yapılabilir.
+- Mimari: Event-Driven Architecture (GameEventBus) temelinde Singleton (GameManager), Command (PlayerCommands), State (PlayerStates), Prototype (Bullet & Enemy), Flyweight (SparkFlyweightData & SparkEffect), Observer ve Game Loop/Update Method desenleri uygulandı.
+- Not: Unity 6.6'da GetInstanceID() obsolete hatası verdiği için Bullet.cs içinde çarpışma takibini eski sürümlerde de sorunsuz derlenecek şekilde HashSet<Enemy> olarak revize ettim. Ayrıca oynanış testinden sonra ekran taşmasını ve kıvılcım görünürlüğünü Inspector'dan (minX/maxX, spark scale/count) ince ayar yaptım.
+
+---
+
+[Prompt 1]
+Unity 6.6 (2D URP) ile ödev için Fixed Shooter / Shoot 'em up ("Uzay Savaşı") yapacağım. Elimde sadece derste verilen 8 PNG var (oyuncu normal/ateş, 3 düşman, 3 mermi). Kıvılcım için ekstra PNG yok, onu kodla basit geometrik şekilden çözeceğiz.
+Mimariyi baştan EDA (Event-Driven Architecture) üzerine kurmak istiyorum. Kullanmam gereken desenler: Game Loop/Update Method, Command, State, Prototype, Flyweight, Observer ve Singleton.
+Ama sırf desen olsun diye 25 tane dosya açıp projeyi şişirmeyelim; desenlerin net okunduğu, Awake/Start/OnEnable/OnDisable yaşam döngüsüne dikkat eden (memory leak / lapsed listener bırakmayan) ve tüm denge değerleri Inspector'dan ayarlanabilir kompakt bir yapı planla. Unity 6 olduğu için fizikte linearVelocity kullan, Input tarafı New Input System desteklesin.
+
+[Prompt 2]
+Plan tamam, önce çekirdek iletişim ve yönetim katmanını yazalım.
+1) Merkezi bir static Event Bus yaz (skor, kill, silah değişimi, düşman hasar/ölüm ve ateş etme olaylarını taşısın).
+2) Singleton bir GameManager yaz. Event Bus'ı dinlesin; düşman öldükçe skoru ve kill sayacını artırsın. 3. kill'de 2. mermi, 7. kill'de 3. mermi otomatik açılsın ve aktifleşsin (eşikler Inspector'dan değiştirilebilir olsun). Açılan silahlar arasında 1-2-3 ile geçiş fonksiyonu da olsun.
+Canvas/TMP kurulumuyla vakit kaybetmek yerine şimdilik temiz bir OnGUI paneli koy, test ederken skor, kill ve aktif mermiyi direkt ekranda göreyim.
+
+[Prompt 3]
+Şimdi oyuncu tarafını yazalım. Gemi sadece X ekseninde hareket edecek, ekran sınırları (minX/maxX) Inspector'dan ayarlanacak.
+- Hareket, ateş ve 1-2-3 silah değişimini Command Pattern ile kapsülle.
+- Ateş edildiğinde geminin oyuncu_ates_durumu sprite'ına geçip kısa süre sonra oyuncu_normal_durumu sprite'ına dönmesini State Pattern ile yap.
+- Girdileri UnityEngine.InputSystem (Keyboard.current) üzerinden oku ama Active Input Handling değişirse diye #if ENABLE_INPUT_SYSTEM ile fallback da bırak.
+- Ateş edildiğinde seçili mermi prototipini FirePoint'ten klonlasın ve Event Bus üzerinden kıvılcım olayını fırlatsın.
+
+[Prompt 4]
+Mermi ve kıvılcım sistemini yazalım.
+- Mermiler Prototype Pattern kullansın (IBulletPrototype -> Clone). Tek bir Bullet scriptinde enum üzerinden 3 farklı davranış tanımlayalım:
+  1) Straight: standart düz atış
+  2) Wave: daha hızlı, sinüs dalgasıyla zikzak çizerek giden mermi
+  3) PiercingHeavy: zamanla hızlanan, yüksek hasarlı ve birden fazla düşmanı delebilen ağır mermi (aynı düşmana tek geçişte iki kere hasar vurmasın).
+- Kıvılcım için Flyweight Pattern kur: ortak ayarları (renk geçişi, hız aralığı, ömür, sayı, scale) tutan bir ScriptableObject ve bunları paylaşan SparkEffect/SparkFactory yaz. Sprite boş bırakılırsa bellekte tek seferlik prosedürel daire sprite üretip hepsi onu paylaşsın. GameManager ateş eventini yakalayınca bunu tetiklesin.
+
+[Prompt 5]
+Düşman ve spawner tarafını çıkaralım.
+- Enemy scripti de Prototype (Clone) olsun. Üstten aşağı doğru insin, ekran altından çıkınca yok olsun.
+- Mermi çarpınca canı düşsün, anlık hasar parlaması (hit flash) yapsın ve kalan can oranına göre kalıcı olarak kırmızıya doğru renk değiştirsin ki hasar aldığı net belli olsun. Hasar ve ölümde Event Bus'a haber versin.
+- EnemySpawner yaz: Update döngüsünde rastgele zaman aralıklarıyla ve rastgele X pozisyonunda 3 düşman prototipinden birini seçip sahneye klonlasın.
+
+[Prompt 6]
+Unity'de derlerken Bullet.cs 87. satırda şu hatayı verdi:
+CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'
+Unity 6.6'da GetEntityId'ye geçersek hocanın bilgisayarında daha eski bir Unity sürümü varsa proje derlenmeyebilir. ID tutmak yerine direkt HashSet<Enemy> ile vurulan düşmanları takip edecek şekilde sadece değişen satırları güncelle.
+
+[Prompt 7]
+Derleme tertemiz oldu, sahneyi ve prefabları kuruyorum. 3 mermi ve 3 düşman için başlangıç değerlerini (can, hız, hasar, delme sayısı) dengeli öner; özellikle düşman canları 1 olmasın ki tek mermide ölüp renk değişimi görünmeden kaybolmasınlar.
+
+[Prompt 8]
+Oyunu test ettim, tüm mekanikler ve 3 mermi geçişi sorunsuz çalışıyor. Sadece iki detay kaldı: kıvılcımlar geminin boyutuna göre biraz ufak kaldı, bir de gemi en sağ/sola yaslanınca kanat ucu hafif ekrandan taşıyor. SparkFlyweightData içindeki scale/count değerini büyütüp Player'da minX/maxX'i daraltacağım, başka koda dokunmama gerek var mı?
