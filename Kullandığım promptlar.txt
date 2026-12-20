@@ -5,6 +5,7 @@ Proje Unity 6.6 (6000.6.4f1) - 2D URP ile geliştirildi, Active Input Handling a
 - Mermi kuralı: Tip 1 (düz) ile başlar. 3 düşman öldürülünce Tip 2 (dalgalı), 7 düşman öldürülünce Tip 3 (hızlanan ve delen ağır mermi) otomatik açılır; açılanlar arasında 1-2-3 ile geçiş yapılabilir.
 - Mimari: Event-Driven Architecture (GameEventBus) temelinde Singleton (GameManager), Command (PlayerCommands), State (PlayerStates), Prototype (Bullet & Enemy), Flyweight (SparkFlyweightData & SparkEffect), Observer ve Game Loop/Update Method desenleri uygulandı.
 - Not: Unity 6.6'da GetInstanceID() obsolete hatası verdiği için Bullet.cs içinde çarpışma takibini eski sürümlerde de sorunsuz derlenecek şekilde HashSet<Enemy> olarak revize ettim. Ayrıca oynanış testinden sonra ekran taşmasını ve kıvılcım görünürlüğünü Inspector'dan (minX/maxX, spark scale/count) ince ayar yaptım.
+- Oyun Döngüsü (Can / Game Over): Oyuncunun 3 canı vardır; ekran altından kaçan veya gemiye çarpan düşmanlar GameEventBus (OnEnemyEscaped) üzerinden can düşürür, can 0 olunca oyun biter ve yeniden başlatılabilir.
 
 ---
 
@@ -50,3 +51,12 @@ Derleme tertemiz oldu, sahneyi ve prefabları kuruyorum. 3 mermi ve 3 düşman i
 
 [Prompt 8]
 Oyunu test ettim, tüm mekanikler ve 3 mermi geçişi sorunsuz çalışıyor. Sadece iki detay kaldı: kıvılcımlar geminin boyutuna göre biraz ufak kaldı, bir de gemi en sağ/sola yaslanınca kanat ucu hafif ekrandan taşıyor. SparkFlyweightData içindeki scale/count değerini büyütüp Player'da minX/maxX'i daraltacağım, başka koda dokunmama gerek var mı?
+
+
+[Prompt 9]
+Oyunu son kez oynarken bir şey fark ettim: düşmanlar alta geçince ya da gemiye çarpınca bir şey olmuyor, yani oyunda fail state (kaybetme koşulu) yok. Ödev maddelerinde zorunlu yazmasa da oyun döngüsünün tam olması için bunu eklemek istiyorum.
+Mevcut EDA yapısını bozmadan ve ekstra Canvas/script şişirmeden minimal bir değişiklik yapalım:
+- GameEventBus'a OnEnemyEscaped gibi tek bir event ekle.
+- Düşman ekran altından kaçınca veya Player'a (Trigger) çarpınca bu eventi fırlatıp yok olsun.
+- GameManager bu eventi dinleyip canı (varsayılan 3, Inspector'dan ayarlanabilir) düşürsün; 0 olunca Time.timeScale = 0 ile oyunu durdurup mevcut OnGUI üzerinden Game Over + Yeniden Başlat (SceneManager ile) göstersin. Sahne yenilenirken timeScale'in takılı kalmamasına dikkat et, ayrıca Game Over iken oyuncu hareket ve ateş edemesin.
+Sadece değişen satırları diff olarak ver, hızlıca ekleyeyim.

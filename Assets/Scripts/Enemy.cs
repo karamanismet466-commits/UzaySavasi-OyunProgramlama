@@ -64,6 +64,7 @@ public class Enemy : MonoBehaviour, IEnemyPrototype
 
         if (transform.position.y < destroyY)
         {
+            GameEventBus.RaiseEnemyEscaped();
             Destroy(gameObject);
         }
     }
@@ -86,5 +87,11 @@ public class Enemy : MonoBehaviour, IEnemyPrototype
             GameEventBus.RaiseEnemyKilled(this, scoreValue);
             Destroy(gameObject);
         }
+    }
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (!other.TryGetComponent<PlayerController>(out _)) return;
+        GameEventBus.RaiseEnemyEscaped();
+        Destroy(gameObject);
     }
 }

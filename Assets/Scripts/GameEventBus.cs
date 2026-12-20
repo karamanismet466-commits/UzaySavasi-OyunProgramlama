@@ -17,4 +17,7 @@ public static class GameEventBus
     public static void RaiseEnemyDamaged(Enemy enemy, int currentHp, int maxHp) => OnEnemyDamaged?.Invoke(enemy, currentHp, maxHp);
     public static void RaiseEnemyKilled(Enemy enemy, int scoreValue) => OnEnemyKilled?.Invoke(enemy, scoreValue);
     public static void RaiseBulletFired(Vector3 muzzlePosition) => OnBulletFired?.Invoke(muzzlePosition);
+
+    public static event Action OnEnemyEscaped;
+    public static void RaiseEnemyEscaped() => OnEnemyEscaped?.Invoke();
 }
