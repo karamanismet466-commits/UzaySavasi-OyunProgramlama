@@ -1,0 +1,4097 @@
+fileFormatVersion: 2
+guid: 9c3f19e63b643fe458306bd1b6692553
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3666130771105027774
+    second: merm_tip_03_0
+  - first:
+      213: 7886552902291454423
+    second: merm_tip_03_1
+  - first:
+      213: -1283043931518338328
+    second: merm_tip_03_2
+  - first:
+      213: -4144249462934434879
+    second: merm_tip_03_3
+  - first:
+      213: -1010311299873934613
+    second: merm_tip_03_4
+  - first:
+      213: -8624161933725492338
+    second: merm_tip_03_5
+  - first:
+      213: 7163771258605062819
+    second: merm_tip_03_6
+  - first:
+      213: 523426245949985117
+    second: merm_tip_03_7
+  - first:
+      213: 806680503460569231
+    second: merm_tip_03_8
+  - first:
+      213: 8387266514834699387
+    second: merm_tip_03_9
+  - first:
+      213: -1560750619974064551
+    second: merm_tip_03_10
+  - first:
+      213: 1123684149740150216
+    second: merm_tip_03_11
+  - first:
+      213: 8538586129117778132
+    second: merm_tip_03_12
+  - first:
+      213: -7230176307806419469
+    second: merm_tip_03_13
+  - first:
+      213: 5173980667658825264
+    second: merm_tip_03_14
+  - first:
+      213: -2011307004056061432
+    second: merm_tip_03_15
+  - first:
+      213: -1088504832613831996
+    second: merm_tip_03_16
+  - first:
+      213: 909585153678569430
+    second: merm_tip_03_17
+  - first:
+      213: 2809927204562244119
+    second: merm_tip_03_18
+  - first:
+      213: 3332267054722198003
+    second: merm_tip_03_19
+  - first:
+      213: 4289759855204295301
+    second: merm_tip_03_20
+  - first:
+      213: -4033804761031509144
+    second: merm_tip_03_21
+  - first:
+      213: 2002955362189452188
+    second: merm_tip_03_22
+  - first:
+      213: 1492752191143082995
+    second: merm_tip_03_23
+  - first:
+      213: 5562028739572903653
+    second: merm_tip_03_24
+  - first:
+      213: -2571365947809595570
+    second: merm_tip_03_25
+  - first:
+      213: -4712503782453915043
+    second: merm_tip_03_26
+  - first:
+      213: -8636454111628498384
+    second: merm_tip_03_27
+  - first:
+      213: 1621276200615170791
+    second: merm_tip_03_28
+  - first:
+      213: 6087880314747611736
+    second: merm_tip_03_29
+  - first:
+      213: -8651382386453039185
+    second: merm_tip_03_30
+  - first:
+      213: -6868276688821738633
+    second: merm_tip_03_31
+  - first:
+      213: 2890026899612126637
+    second: merm_tip_03_32
+  - first:
+      213: -7149820277346875403
+    second: merm_tip_03_33
+  - first:
+      213: -4630285554691999353
+    second: merm_tip_03_34
+  - first:
+      213: -6516660047654428469
+    second: merm_tip_03_35
+  - first:
+      213: -4884491683544419824
+    second: merm_tip_03_36
+  - first:
+      213: 6676346614787592486
+    second: merm_tip_03_37
+  - first:
+      213: 7260258006670236905
+    second: merm_tip_03_38
+  - first:
+      213: 4170247685168847819
+    second: merm_tip_03_39
+  - first:
+      213: 3352240379138706533
+    second: merm_tip_03_40
+  - first:
+      213: -8907458105310923158
+    second: merm_tip_03_41
+  - first:
+      213: -921457255580130356
+    second: merm_tip_03_42
+  - first:
+      213: -4169685830011960555
+    second: merm_tip_03_43
+  - first:
+      213: -3615641545523846332
+    second: merm_tip_03_44
+  - first:
+      213: 6867983087409768875
+    second: merm_tip_03_45
+  - first:
+      213: -7319011888193283790
+    second: merm_tip_03_46
+  - first:
+      213: 8826392389695289244
+    second: merm_tip_03_47
+  - first:
+      213: -2586772377127996571
+    second: merm_tip_03_48
+  - first:
+      213: 5123369117630706631
+    second: merm_tip_03_49
+  - first:
+      213: -3571037766267102361
+    second: merm_tip_03_50
+  - first:
+      213: 8505015222653197235
+    second: merm_tip_03_51
+  - first:
+      213: 4047103494622305869
+    second: merm_tip_03_52
+  - first:
+      213: 7752181865142261738
+    second: merm_tip_03_53
+  - first:
+      213: 4730063864345071349
+    second: merm_tip_03_54
+  - first:
+      213: -71181813701062673
+    second: merm_tip_03_55
+  - first:
+      213: 596170546213587546
+    second: merm_tip_03_56
+  - first:
+      213: -4579726775873996335
+    second: merm_tip_03_57
+  - first:
+      213: 5294703407912190319
+    second: merm_tip_03_58
+  - first:
+      213: 2769229640712092883
+    second: merm_tip_03_59
+  - first:
+      213: -2435683589701740418
+    second: merm_tip_03_60
+  - first:
+      213: 5666612918520798539
+    second: merm_tip_03_61
+  - first:
+      213: -7448025139744559733
+    second: merm_tip_03_62
+  - first:
+      213: 419865692900956865
+    second: merm_tip_03_63
+  - first:
+      213: 3234951778195613470
+    second: merm_tip_03_64
+  - first:
+      213: 6436685990073252824
+    second: merm_tip_03_65
+  - first:
+      213: -2391145260460320783
+    second: merm_tip_03_66
+  - first:
+      213: 1818686359713106608
+    second: merm_tip_03_67
+  - first:
+      213: 8076355932838055966
+    second: merm_tip_03_68
+  - first:
+      213: 929748938789331040
+    second: merm_tip_03_69
+  - first:
+      213: -4127461159210751269
+    second: merm_tip_03_70
+  - first:
+      213: -267739238106485651
+    second: merm_tip_03_71
+  - first:
+      213: 628351081202209141
+    second: merm_tip_03_72
+  - first:
+      213: -4659877544020587841
+    second: merm_tip_03_73
+  - first:
+      213: -2700322386889852081
+    second: merm_tip_03_74
+  - first:
+      213: -1052465682442873530
+    second: merm_tip_03_75
+  - first:
+      213: 6177571479253481867
+    second: merm_tip_03_76
+  - first:
+      213: -6014019235204011395
+    second: merm_tip_03_77
+  - first:
+      213: -4771842476116529877
+    second: merm_tip_03_78
+  - first:
+      213: -8332858808294850890
+    second: merm_tip_03_79
+  - first:
+      213: -2947229000315079501
+    second: merm_tip_03_80
+  - first:
+      213: 159506541548395599
+    second: merm_tip_03_81
+  - first:
+      213: -381932172548704062
+    second: merm_tip_03_82
+  - first:
+      213: 456027577307650365
+    second: merm_tip_03_83
+  - first:
+      213: -8654536032705590201
+    second: merm_tip_03_84
+  - first:
+      213: 4356520541859309858
+    second: merm_tip_03_85
+  - first:
+      213: -6144330235600088909
+    second: merm_tip_03_86
+  - first:
+      213: 191472528856152920
+    second: merm_tip_03_87
+  - first:
+      213: 8992162134144018279
+    second: merm_tip_03_88
+  - first:
+      213: -5525072421623178064
+    second: merm_tip_03_89
+  - first:
+      213: 2544203749609183588
+    second: merm_tip_03_90
+  - first:
+      213: 2139941912460306368
+    second: merm_tip_03_91
+  - first:
+      213: 2916771772429413504
+    second: merm_tip_03_92
+  - first:
+      213: -8034359268926597849
+    second: merm_tip_03_93
+  - first:
+      213: 7731764306747151576
+    second: merm_tip_03_94
+  - first:
+      213: 3577287871373014945
+    second: merm_tip_03_95
+  - first:
+      213: 4038157633026280828
+    second: merm_tip_03_96
+  - first:
+      213: 6625316328595022027
+    second: merm_tip_03_97
+  - first:
+      213: 8128168943044221908
+    second: merm_tip_03_98
+  - first:
+      213: 5499351975738173036
+    second: merm_tip_03_99
+  - first:
+      213: 511807090917162746
+    second: merm_tip_03_100
+  - first:
+      213: -3608268093758072702
+    second: merm_tip_03_101
+  - first:
+      213: 3961044409324860553
+    second: merm_tip_03_102
+  - first:
+      213: 5038874424087437669
+    second: merm_tip_03_103
+  - first:
+      213: 7443082116595097710
+    second: merm_tip_03_104
+  - first:
+      213: -6454319799333931322
+    second: merm_tip_03_105
+  - first:
+      213: -8976403691623463686
+    second: merm_tip_03_106
+  - first:
+      213: 3245682214138890845
+    second: merm_tip_03_107
+  - first:
+      213: 228550490604657179
+    second: merm_tip_03_108
+  - first:
+      213: -287773778964097062
+    second: merm_tip_03_109
+  - first:
+      213: 4412754063695867080
+    second: merm_tip_03_110
+  - first:
+      213: -6868877966229200075
+    second: merm_tip_03_111
+  - first:
+      213: -2620741180378159035
+    second: merm_tip_03_112
+  - first:
+      213: 802649503994892469
+    second: merm_tip_03_113
+  - first:
+      213: -5580866283459118856
+    second: merm_tip_03_114
+  - first:
+      213: -5992178879556428091
+    second: merm_tip_03_115
+  - first:
+      213: 5558176575057582559
+    second: merm_tip_03_116
+  - first:
+      213: -6605504927172963212
+    second: merm_tip_03_117
+  - first:
+      213: -5331860626864414182
+    second: merm_tip_03_118
+  - first:
+      213: 4075504834573760390
+    second: merm_tip_03_119
+  - first:
+      213: 8504738315476878469
+    second: merm_tip_03_120
+  - first:
+      213: 213111949520518376
+    second: merm_tip_03_121
+  - first:
+      213: 1771084872757648626
+    second: merm_tip_03_122
+  - first:
+      213: -3938130179991125162
+    second: merm_tip_03_123
+  - first:
+      213: -1929261374234135947
+    second: merm_tip_03_124
+  - first:
+      213: -3264365138100820799
+    second: merm_tip_03_125
+  - first:
+      213: -1295008409594239550
+    second: merm_tip_03_126
+  - first:
+      213: -9035509389144312415
+    second: merm_tip_03_127
+  - first:
+      213: -5249961956658461033
+    second: merm_tip_03_128
+  - first:
+      213: 4429544214501841379
+    second: merm_tip_03_129
+  - first:
+      213: 2025771343276010377
+    second: merm_tip_03_130
+  - first:
+      213: 211839229823986135
+    second: merm_tip_03_131
+  - first:
+      213: 7821344744496077450
+    second: merm_tip_03_132
+  - first:
+      213: 1865814074078133642
+    second: merm_tip_03_133
+  - first:
+      213: -2343397264684257765
+    second: merm_tip_03_134
+  - first:
+      213: 8502265340185474367
+    second: merm_tip_03_135
+  - first:
+      213: -3437609300875427297
+    second: merm_tip_03_136
+  - first:
+      213: -3805059575918039577
+    second: merm_tip_03_137
+  - first:
+      213: -6355674751937331801
+    second: merm_tip_03_138
+  - first:
+      213: 5496624568397580162
+    second: merm_tip_03_139
+  - first:
+      213: 6049072809360747120
+    second: merm_tip_03_140
+  - first:
+      213: -1269220609387466483
+    second: merm_tip_03_141
+  - first:
+      213: 130998163391275360
+    second: merm_tip_03_142
+  - first:
+      213: 2138702330004871488
+    second: merm_tip_03_143
+  - first:
+      213: -6622199703233821517
+    second: merm_tip_03_144
+  - first:
+      213: -5388550227316626575
+    second: merm_tip_03_145
+  - first:
+      213: 6150237467782280974
+    second: merm_tip_03_146
+  - first:
+      213: 1936662365911418277
+    second: merm_tip_03_147
+  - first:
+      213: 144188165213080674
+    second: merm_tip_03_148
+  - first:
+      213: 8984456525355783862
+    second: merm_tip_03_149
+  - first:
+      213: 5131766851135347827
+    second: merm_tip_03_150
+  - first:
+      213: -5121099799992410520
+    second: merm_tip_03_151
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: merm_tip_03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb618d72386b0e230800000000000000
+      internalID: 3666130771105027774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1282
+        width: 319
+        height: 766
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d97863741aa27d60800000000000000
+      internalID: 7886552902291454423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2042
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaf0a69756b13ee0800000000000000
+      internalID: -1283043931518338328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2039
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb8035121bac76c0800000000000000
+      internalID: -4144249462934434879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2040
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be27372c937aaf1f0800000000000000
+      internalID: -1010311299873934613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_5
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2037
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b98def962d05880800000000000000
+      internalID: -8624161933725492338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2035
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aace412104da6360800000000000000
+      internalID: 7163771258605062819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1983
+        width: 17
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5117ffb565934700800000000000000
+      internalID: 523426245949985117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2025
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f802008d4a7e13b00800000000000000
+      internalID: 806680503460569231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_9
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2030
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b743045257e856470800000000000000
+      internalID: 8387266514834699387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_10
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2027
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956a9719499175ae0800000000000000
+      internalID: -1560750619974064551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2015
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd9ff8d7c0289f00800000000000000
+      internalID: 1123684149740150216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2018
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0942658d62f7670800000000000000
+      internalID: 8538586129117778132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_13
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1854
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5c0c584f049ab90800000000000000
+      internalID: -7230176307806419469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_14
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1860
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03eea8a110cadc740800000000000000
+      internalID: 5173980667658825264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_15
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1857
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80abbf8afe66614e0800000000000000
+      internalID: -2011307004056061432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_16
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1848
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caa1c33f9ad4e0f0800000000000000
+      internalID: -1088504832613831996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_17
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1850
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfeaf9c0ee7f9c00800000000000000
+      internalID: 909585153678569430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_18
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1848
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71293a8a7eddef620800000000000000
+      internalID: 2809927204562244119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_19
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1850
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9247d2b379e3e20800000000000000
+      internalID: 3332267054722198003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_20
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1792
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582ee253cd9488b30800000000000000
+      internalID: 4289759855204295301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1752
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bff6d11fb0508c0800000000000000
+      internalID: -4033804761031509144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_22
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1758
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9324403a4debcb10800000000000000
+      internalID: 2002955362189452188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_23
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1747
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbf4ca753257b410800000000000000
+      internalID: 1492752191143082995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1690
+        width: 42
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eea1c47bab403d40800000000000000
+      internalID: 5562028739572903653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1749
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ff54d4b4ca05cd0800000000000000
+      internalID: -2571365947809595570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1715
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52562c17c2d99eb0800000000000000
+      internalID: -4712503782453915043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1689
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aeb6d4eb6252880800000000000000
+      internalID: -8636454111628498384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_28
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1189
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e256745d1eef7610800000000000000
+      internalID: 1621276200615170791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_29
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1188
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aef9b24ee7c7450800000000000000
+      internalID: 6087880314747611736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_30
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1155
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa735677e8d10f780800000000000000
+      internalID: -8651382386453039185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_31
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1160
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7732fafbdbafea0a0800000000000000
+      internalID: -6868276688821738633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_32
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad44b637207b1820800000000000000
+      internalID: 2890026899612126637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_33
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7cad0d65cb6cc90800000000000000
+      internalID: -7149820277346875403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_34
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1118
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789f5fff1dbedbfb0800000000000000
+      internalID: -4630285554691999353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_35
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1120
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e391a63c2095a0800000000000000
+      internalID: -6516660047654428469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_36
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1105
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0123cf561bcc63cb0800000000000000
+      internalID: -4884491683544419824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_37
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1088
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621dbc39fd527ac50800000000000000
+      internalID: 6676346614787592486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_38
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1091
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecd349c03e91c460800000000000000
+      internalID: 7260258006670236905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_39
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 1094
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb52ebbc22bfd930800000000000000
+      internalID: 4170247685168847819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_40
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1084
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c88482ddc858e20800000000000000
+      internalID: 3352240379138706533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_41
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1074
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66b4450c0a526480800000000000000
+      internalID: -8907458105310923158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_42
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1065
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3a07512835633f0800000000000000
+      internalID: -921457255580130356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_43
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1063
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513482d54dc4226c0800000000000000
+      internalID: -4169685830011960555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_44
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1045
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44328ebbb29a2ddc0800000000000000
+      internalID: -3615641545523846332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_45
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 1051
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba92378da3aff4f50800000000000000
+      internalID: 6867983087409768875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_46
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1042
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239d0692775ad6a90800000000000000
+      internalID: -7319011888193283790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_47
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1047
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97bffb3d15ad7a70800000000000000
+      internalID: 8826392389695289244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_48
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1026
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5633e727a30f91cd0800000000000000
+      internalID: -2586772377127996571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_49
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 1023
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3b595511dd91740800000000000000
+      internalID: 5123369117630706631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_50
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1032
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b152e5210217ec0800000000000000
+      internalID: -3571037766267102361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_51
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb98839842e70670800000000000000
+      internalID: 8505015222653197235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_52
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 543
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e54369f233a2830800000000000000
+      internalID: 4047103494622305869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_53
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 480
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae797026558459b60800000000000000
+      internalID: 7752181865142261738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_54
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 448
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe033f060094a140800000000000000
+      internalID: 4730063864345071349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_55
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef41ef748c130ff0800000000000000
+      internalID: -71181813701062673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_56
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a8c9004f5064800800000000000000
+      internalID: 596170546213587546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_57
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 224
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d97fa303ca8170c0800000000000000
+      internalID: -4579726775873996335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_58
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 227
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6108ab62b09a7940800000000000000
+      internalID: 5294703407912190319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_59
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 228
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc702cafa74e6620800000000000000
+      internalID: 2769229640712092883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_60
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 225
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7854921ea6b23ed0800000000000000
+      internalID: -2435683589701740418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_61
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 229
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d52182d6ad3ae40800000000000000
+      internalID: 5666612918520798539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_62
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 225
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8da853c89c43a890800000000000000
+      internalID: -7448025139744559733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_63
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 222
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca1cb68f99a3d500800000000000000
+      internalID: 419865692900956865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_64
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 223
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e172ed4b08bd4ec20800000000000000
+      internalID: 3234951778195613470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_65
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 229
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbbc011ec3b35950800000000000000
+      internalID: 6436685990073252824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_66
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 222
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f757efed02f0ded0800000000000000
+      internalID: -2391145260460320783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_67
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 227
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba4c8cbb954d3910800000000000000
+      internalID: 1818686359713106608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_68
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 229
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e105e683eeaf41070800000000000000
+      internalID: 8076355932838055966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_69
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 231
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060a5dadbb127ec00800000000000000
+      internalID: 929748938789331040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_70
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 224
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda6505a1ff48b6c0800000000000000
+      internalID: -4127461159210751269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_71
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 221
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6caa3cd49cc84cf0800000000000000
+      internalID: -267739238106485651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_72
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 227
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5715a4daaf958b800800000000000000
+      internalID: 628351081202209141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_73
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 228
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba45d3101ac45fb0800000000000000
+      internalID: -4659877544020587841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_74
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 226
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b35669817868ad0800000000000000
+      internalID: -2700322386889852081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_75
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 216
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64514bbb904e461f0800000000000000
+      internalID: -1052465682442873530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_76
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 214
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89fc7bb7842bb550800000000000000
+      internalID: 6177571479253481867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_77
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 212
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a6c458e59e98ca0800000000000000
+      internalID: -6014019235204011395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_78
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 213
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d24fedc8207cdb0800000000000000
+      internalID: -4771842476116529877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_79
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 211
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6beb910301dbb5c80800000000000000
+      internalID: -8332858808294850890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_80
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 221
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b47d7cd6d65917d0800000000000000
+      internalID: -2947229000315079501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_81
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 201
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cd75cba5ea63200800000000000000
+      internalID: 159506541548395599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_82
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 191
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f0fe66ba13baf0800000000000000
+      internalID: -381932172548704062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_83
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 208
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3954395aa2245600800000000000000
+      internalID: 456027577307650365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_84
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 204
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cc3caf459e4e780800000000000000
+      internalID: -8654536032705590201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_85
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 204
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229673ad958757c30800000000000000
+      internalID: 4356520541859309858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_86
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 186
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b05d5c6434fabaa0800000000000000
+      internalID: -6144330235600088909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_87
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 196
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b77b2204f38a200800000000000000
+      internalID: 191472528856152920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_88
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 193
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7676f5881d39acc70800000000000000
+      internalID: 8992162134144018279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_89
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcd7d6d7eff253b0800000000000000
+      internalID: -5525072421623178064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_90
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 165
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4691cab94d3de4320800000000000000
+      internalID: 2544203749609183588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_91
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 167
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7aa2cd4d992bd10800000000000000
+      internalID: 2139941912460306368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_92
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 159
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08caa8a29747a7820800000000000000
+      internalID: 2916771772429413504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_93
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72553c110d8308090800000000000000
+      internalID: -8034359268926597849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_94
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 85
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d455be1caebc4b60800000000000000
+      internalID: 7731764306747151576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_95
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 86
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a77080ad5415a130800000000000000
+      internalID: 3577287871373014945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_96
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d409fd8fa6a0830800000000000000
+      internalID: 4038157633026280828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_97
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 78
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc06082391ad1fb50800000000000000
+      internalID: 6625316328595022027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_98
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 74
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db538cb69e0dc070800000000000000
+      internalID: 8128168943044221908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_99
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 70
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6667b03c7f915c40800000000000000
+      internalID: 5499351975738173036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_100
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afeb4a766dd4a1700800000000000000
+      internalID: 511807090917162746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_101
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 57
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2889c21494bdcedc0800000000000000
+      internalID: -3608268093758072702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_102
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 62
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984fa5d57e478f630800000000000000
+      internalID: 3961044409324860553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_103
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 62
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5616883779dade540800000000000000
+      internalID: 5038874424087437669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_104
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 56
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60a6b9ffb32b4760800000000000000
+      internalID: 7443082116595097710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_105
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 45
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c63ee5c656ad66a0800000000000000
+      internalID: -6454319799333931322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_106
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 48
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af44748c6686d6380800000000000000
+      internalID: -8976403691623463686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_107
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 24
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a4d8307cafa0d20800000000000000
+      internalID: 3245682214138890845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_108
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a5bb5d579fb2300800000000000000
+      internalID: 228550490604657179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_109
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad75c21d54f910cf0800000000000000
+      internalID: -287773778964097062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_110
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cce0cfe0704d3d30800000000000000
+      internalID: 4412754063695867080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_111
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533a661f1e7dca0a0800000000000000
+      internalID: -6868877966229200075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_112
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 36
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548625f18c141abd0800000000000000
+      internalID: -2620741180378159035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_113
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b052c4a875932b00800000000000000
+      internalID: 802649503994892469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_114
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 19
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8f6731fa7cc82b0800000000000000
+      internalID: -5580866283459118856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_115
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 23
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ced0759e0187dca0800000000000000
+      internalID: -5992178879556428091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_116
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 0
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd95433852c922d40800000000000000
+      internalID: 5558176575057582559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_117
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 33
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47453c524488454a0800000000000000
+      internalID: -6605504927172963212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_118
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 31
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12eadf520d6106b0800000000000000
+      internalID: -5331860626864414182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_119
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 35
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687f729dd0a1f8830800000000000000
+      internalID: 4075504834573760390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_120
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58447a91076e60670800000000000000
+      internalID: 8504738315476878469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_121
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 0
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecbf80603025f200800000000000000
+      internalID: 213111949520518376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_122
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 26
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc99c3ee48249810800000000000000
+      internalID: 1771084872757648626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_123
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 21
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65342666773f859c0800000000000000
+      internalID: -3938130179991125162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_124
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 9
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57274e57003e935e0800000000000000
+      internalID: -1929261374234135947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_125
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 14
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4e456c335a2b2d0800000000000000
+      internalID: -3264365138100820799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_126
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5edf476b4370ee0800000000000000
+      internalID: -1295008409594239550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_127
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 11
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5b85f251c6b9280800000000000000
+      internalID: -9035509389144312415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_128
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796ce097a636427b0800000000000000
+      internalID: -5249961956658461033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_129
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9d44e8ef6e87d30800000000000000
+      internalID: 4429544214501841379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98be120cd4cfc1c10800000000000000
+      internalID: 2025771343276010377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_131
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9a62b38aa90f200800000000000000
+      internalID: 211839229823986135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_132
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a9e891b9ffa8c60800000000000000
+      internalID: 7821344744496077450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_133
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8df95ec304b4e910800000000000000
+      internalID: 1865814074078133642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_134
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e6fd68a949a7fd0800000000000000
+      internalID: -2343397264684257765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_135
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 2
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35fedba74d1ef570800000000000000
+      internalID: 8502265340185474367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_136
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12cdb8dd882b40d0800000000000000
+      internalID: -3437609300875427297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_137
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ede43cc976b13bc0800000000000000
+      internalID: -3805059575918039577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_138
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 3
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad3bd6ac7b1cc7a0800000000000000
+      internalID: -6355674751937331801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_139
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 11
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287c50f2ceee74c40800000000000000
+      internalID: 5496624568397580162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_140
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 5
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07aeb66bbaf92f350800000000000000
+      internalID: 6049072809360747120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_141
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 0
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01fad39492d26ee0800000000000000
+      internalID: -1269220609387466483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_142
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0616a23b22661d100800000000000000
+      internalID: 130998163391275360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_143
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0499d3410723ead10800000000000000
+      internalID: 2138702330004871488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_144
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b40d01b4783914a0800000000000000
+      internalID: -6622199703233821517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_145
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 0
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b21763e160835b0800000000000000
+      internalID: -5388550227316626575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_146
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 3
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07f57f34680a5550800000000000000
+      internalID: 6150237467782280974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_147
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 3
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a58402392860ea10800000000000000
+      internalID: 1936662365911418277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_148
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c47505f52400200800000000000000
+      internalID: 144188165213080674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_149
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b695cdab933fac70800000000000000
+      internalID: 8984456525355783862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_150
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c1c0803c2b73740800000000000000
+      internalID: 5131766851135347827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: merm_tip_03_151
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ed02a5dd23ee8b0800000000000000
+      internalID: -5121099799992410520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      merm_tip_03_0: 3666130771105027774
+      merm_tip_03_1: 7886552902291454423
+      merm_tip_03_10: -1560750619974064551
+      merm_tip_03_100: 511807090917162746
+      merm_tip_03_101: -3608268093758072702
+      merm_tip_03_102: 3961044409324860553
+      merm_tip_03_103: 5038874424087437669
+      merm_tip_03_104: 7443082116595097710
+      merm_tip_03_105: -6454319799333931322
+      merm_tip_03_106: -8976403691623463686
+      merm_tip_03_107: 3245682214138890845
+      merm_tip_03_108: 228550490604657179
+      merm_tip_03_109: -287773778964097062
+      merm_tip_03_11: 1123684149740150216
+      merm_tip_03_110: 4412754063695867080
+      merm_tip_03_111: -6868877966229200075
+      merm_tip_03_112: -2620741180378159035
+      merm_tip_03_113: 802649503994892469
+      merm_tip_03_114: -5580866283459118856
+      merm_tip_03_115: -5992178879556428091
+      merm_tip_03_116: 5558176575057582559
+      merm_tip_03_117: -6605504927172963212
+      merm_tip_03_118: -5331860626864414182
+      merm_tip_03_119: 4075504834573760390
+      merm_tip_03_12: 8538586129117778132
+      merm_tip_03_120: 8504738315476878469
+      merm_tip_03_121: 213111949520518376
+      merm_tip_03_122: 1771084872757648626
+      merm_tip_03_123: -3938130179991125162
+      merm_tip_03_124: -1929261374234135947
+      merm_tip_03_125: -3264365138100820799
+      merm_tip_03_126: -1295008409594239550
+      merm_tip_03_127: -9035509389144312415
+      merm_tip_03_128: -5249961956658461033
+      merm_tip_03_129: 4429544214501841379
+      merm_tip_03_13: -7230176307806419469
+      merm_tip_03_130: 2025771343276010377
+      merm_tip_03_131: 211839229823986135
+      merm_tip_03_132: 7821344744496077450
+      merm_tip_03_133: 1865814074078133642
+      merm_tip_03_134: -2343397264684257765
+      merm_tip_03_135: 8502265340185474367
+      merm_tip_03_136: -3437609300875427297
+      merm_tip_03_137: -3805059575918039577
+      merm_tip_03_138: -6355674751937331801
+      merm_tip_03_139: 5496624568397580162
+      merm_tip_03_14: 5173980667658825264
+      merm_tip_03_140: 6049072809360747120
+      merm_tip_03_141: -1269220609387466483
+      merm_tip_03_142: 130998163391275360
+      merm_tip_03_143: 2138702330004871488
+      merm_tip_03_144: -6622199703233821517
+      merm_tip_03_145: -5388550227316626575
+      merm_tip_03_146: 6150237467782280974
+      merm_tip_03_147: 1936662365911418277
+      merm_tip_03_148: 144188165213080674
+      merm_tip_03_149: 8984456525355783862
+      merm_tip_03_15: -2011307004056061432
+      merm_tip_03_150: 5131766851135347827
+      merm_tip_03_151: -5121099799992410520
+      merm_tip_03_16: -1088504832613831996
+      merm_tip_03_17: 909585153678569430
+      merm_tip_03_18: 2809927204562244119
+      merm_tip_03_19: 3332267054722198003
+      merm_tip_03_2: -1283043931518338328
+      merm_tip_03_20: 4289759855204295301
+      merm_tip_03_21: -4033804761031509144
+      merm_tip_03_22: 2002955362189452188
+      merm_tip_03_23: 1492752191143082995
+      merm_tip_03_24: 5562028739572903653
+      merm_tip_03_25: -2571365947809595570
+      merm_tip_03_26: -4712503782453915043
+      merm_tip_03_27: -8636454111628498384
+      merm_tip_03_28: 1621276200615170791
+      merm_tip_03_29: 6087880314747611736
+      merm_tip_03_3: -4144249462934434879
+      merm_tip_03_30: -8651382386453039185
+      merm_tip_03_31: -6868276688821738633
+      merm_tip_03_32: 2890026899612126637
+      merm_tip_03_33: -7149820277346875403
+      merm_tip_03_34: -4630285554691999353
+      merm_tip_03_35: -6516660047654428469
+      merm_tip_03_36: -4884491683544419824
+      merm_tip_03_37: 6676346614787592486
+      merm_tip_03_38: 7260258006670236905
+      merm_tip_03_39: 4170247685168847819
+      merm_tip_03_4: -1010311299873934613
+      merm_tip_03_40: 3352240379138706533
+      merm_tip_03_41: -8907458105310923158
+      merm_tip_03_42: -921457255580130356
+      merm_tip_03_43: -4169685830011960555
+      merm_tip_03_44: -3615641545523846332
+      merm_tip_03_45: 6867983087409768875
+      merm_tip_03_46: -7319011888193283790
+      merm_tip_03_47: 8826392389695289244
+      merm_tip_03_48: -2586772377127996571
+      merm_tip_03_49: 5123369117630706631
+      merm_tip_03_5: -8624161933725492338
+      merm_tip_03_50: -3571037766267102361
+      merm_tip_03_51: 8505015222653197235
+      merm_tip_03_52: 4047103494622305869
+      merm_tip_03_53: 7752181865142261738
+      merm_tip_03_54: 4730063864345071349
+      merm_tip_03_55: -71181813701062673
+      merm_tip_03_56: 596170546213587546
+      merm_tip_03_57: -4579726775873996335
+      merm_tip_03_58: 5294703407912190319
+      merm_tip_03_59: 2769229640712092883
+      merm_tip_03_6: 7163771258605062819
+      merm_tip_03_60: -2435683589701740418
+      merm_tip_03_61: 5666612918520798539
+      merm_tip_03_62: -7448025139744559733
+      merm_tip_03_63: 419865692900956865
+      merm_tip_03_64: 3234951778195613470
+      merm_tip_03_65: 6436685990073252824
+      merm_tip_03_66: -2391145260460320783
+      merm_tip_03_67: 1818686359713106608
+      merm_tip_03_68: 8076355932838055966
+      merm_tip_03_69: 929748938789331040
+      merm_tip_03_7: 523426245949985117
+      merm_tip_03_70: -4127461159210751269
+      merm_tip_03_71: -267739238106485651
+      merm_tip_03_72: 628351081202209141
+      merm_tip_03_73: -4659877544020587841
+      merm_tip_03_74: -2700322386889852081
+      merm_tip_03_75: -1052465682442873530
+      merm_tip_03_76: 6177571479253481867
+      merm_tip_03_77: -6014019235204011395
+      merm_tip_03_78: -4771842476116529877
+      merm_tip_03_79: -8332858808294850890
+      merm_tip_03_8: 806680503460569231
+      merm_tip_03_80: -2947229000315079501
+      merm_tip_03_81: 159506541548395599
+      merm_tip_03_82: -381932172548704062
+      merm_tip_03_83: 456027577307650365
+      merm_tip_03_84: -8654536032705590201
+      merm_tip_03_85: 4356520541859309858
+      merm_tip_03_86: -6144330235600088909
+      merm_tip_03_87: 191472528856152920
+      merm_tip_03_88: 8992162134144018279
+      merm_tip_03_89: -5525072421623178064
+      merm_tip_03_9: 8387266514834699387
+      merm_tip_03_90: 2544203749609183588
+      merm_tip_03_91: 2139941912460306368
+      merm_tip_03_92: 2916771772429413504
+      merm_tip_03_93: -8034359268926597849
+      merm_tip_03_94: 7731764306747151576
+      merm_tip_03_95: 3577287871373014945
+      merm_tip_03_96: 4038157633026280828
+      merm_tip_03_97: 6625316328595022027
+      merm_tip_03_98: 8128168943044221908
+      merm_tip_03_99: 5499351975738173036
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

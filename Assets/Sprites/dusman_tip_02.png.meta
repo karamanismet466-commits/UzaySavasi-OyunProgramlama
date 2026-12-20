@@ -1,0 +1,5293 @@
+fileFormatVersion: 2
+guid: 0b91fbf63610a684bb7910fc8678658c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8031488100491697520
+    second: dusman_tip_02_0
+  - first:
+      213: -8235136235974716612
+    second: dusman_tip_02_1
+  - first:
+      213: 3043844193781373978
+    second: dusman_tip_02_2
+  - first:
+      213: 1374395989156098228
+    second: dusman_tip_02_3
+  - first:
+      213: 6419641206888226684
+    second: dusman_tip_02_4
+  - first:
+      213: -726369920829592473
+    second: dusman_tip_02_5
+  - first:
+      213: 5731167068349462444
+    second: dusman_tip_02_6
+  - first:
+      213: -8213618168716086650
+    second: dusman_tip_02_7
+  - first:
+      213: 6037031976249194035
+    second: dusman_tip_02_8
+  - first:
+      213: 2128550629375709009
+    second: dusman_tip_02_9
+  - first:
+      213: 4944701264884897637
+    second: dusman_tip_02_10
+  - first:
+      213: -2017901147888092294
+    second: dusman_tip_02_11
+  - first:
+      213: -1939110055106006813
+    second: dusman_tip_02_12
+  - first:
+      213: -5713919654782497228
+    second: dusman_tip_02_13
+  - first:
+      213: 4296768433032510050
+    second: dusman_tip_02_14
+  - first:
+      213: 2883012459397153410
+    second: dusman_tip_02_15
+  - first:
+      213: 1634314627604610348
+    second: dusman_tip_02_16
+  - first:
+      213: 4197822632576678632
+    second: dusman_tip_02_17
+  - first:
+      213: -1563135449522753293
+    second: dusman_tip_02_18
+  - first:
+      213: -952414794980121634
+    second: dusman_tip_02_19
+  - first:
+      213: -789412303164219977
+    second: dusman_tip_02_20
+  - first:
+      213: 3356872471082780023
+    second: dusman_tip_02_21
+  - first:
+      213: -1436014823974754863
+    second: dusman_tip_02_22
+  - first:
+      213: 5445726365461678322
+    second: dusman_tip_02_23
+  - first:
+      213: 218469372684657750
+    second: dusman_tip_02_24
+  - first:
+      213: -433496784487968650
+    second: dusman_tip_02_25
+  - first:
+      213: -4695441719036602194
+    second: dusman_tip_02_26
+  - first:
+      213: 3050732684961527929
+    second: dusman_tip_02_27
+  - first:
+      213: -5548322472271752507
+    second: dusman_tip_02_28
+  - first:
+      213: -4258462951559264158
+    second: dusman_tip_02_29
+  - first:
+      213: -1264942250383363346
+    second: dusman_tip_02_30
+  - first:
+      213: -1644323455193942918
+    second: dusman_tip_02_31
+  - first:
+      213: 2289756024125104412
+    second: dusman_tip_02_32
+  - first:
+      213: 8480612898498362196
+    second: dusman_tip_02_33
+  - first:
+      213: -6814330767555529601
+    second: dusman_tip_02_34
+  - first:
+      213: 3495425374787141625
+    second: dusman_tip_02_35
+  - first:
+      213: 89296237468332148
+    second: dusman_tip_02_36
+  - first:
+      213: -3985333435277069426
+    second: dusman_tip_02_37
+  - first:
+      213: -4348766952475098609
+    second: dusman_tip_02_38
+  - first:
+      213: -9180264182144941207
+    second: dusman_tip_02_39
+  - first:
+      213: -4542974896702958548
+    second: dusman_tip_02_40
+  - first:
+      213: 385915812140389129
+    second: dusman_tip_02_41
+  - first:
+      213: 1461273802062144836
+    second: dusman_tip_02_42
+  - first:
+      213: 5840760351763848771
+    second: dusman_tip_02_43
+  - first:
+      213: 1251648738623738068
+    second: dusman_tip_02_44
+  - first:
+      213: 7082278548664303757
+    second: dusman_tip_02_45
+  - first:
+      213: -7260888552898366652
+    second: dusman_tip_02_46
+  - first:
+      213: -5239430494573775405
+    second: dusman_tip_02_47
+  - first:
+      213: -1283959306583828925
+    second: dusman_tip_02_48
+  - first:
+      213: -1834210751906975631
+    second: dusman_tip_02_49
+  - first:
+      213: -1079471274554369150
+    second: dusman_tip_02_50
+  - first:
+      213: -8376519997802021687
+    second: dusman_tip_02_51
+  - first:
+      213: -2740096515845427911
+    second: dusman_tip_02_52
+  - first:
+      213: -6853654389501958053
+    second: dusman_tip_02_53
+  - first:
+      213: 1261922487818374194
+    second: dusman_tip_02_54
+  - first:
+      213: -6425162978298891613
+    second: dusman_tip_02_55
+  - first:
+      213: -4471466085345188812
+    second: dusman_tip_02_56
+  - first:
+      213: 6829184600811896759
+    second: dusman_tip_02_57
+  - first:
+      213: -5225917741442648486
+    second: dusman_tip_02_58
+  - first:
+      213: -4888345509500657898
+    second: dusman_tip_02_59
+  - first:
+      213: -6507661721651811842
+    second: dusman_tip_02_60
+  - first:
+      213: 9008981340570899705
+    second: dusman_tip_02_61
+  - first:
+      213: 9122639686353803072
+    second: dusman_tip_02_62
+  - first:
+      213: 413493261454920035
+    second: dusman_tip_02_63
+  - first:
+      213: 6263947384367595959
+    second: dusman_tip_02_64
+  - first:
+      213: -7835707908889207501
+    second: dusman_tip_02_65
+  - first:
+      213: 8765524619820740184
+    second: dusman_tip_02_66
+  - first:
+      213: -2042154855808511012
+    second: dusman_tip_02_67
+  - first:
+      213: -7112284669283693075
+    second: dusman_tip_02_68
+  - first:
+      213: 1548975183143150799
+    second: dusman_tip_02_69
+  - first:
+      213: -892857546959527316
+    second: dusman_tip_02_70
+  - first:
+      213: 5500011439845708796
+    second: dusman_tip_02_71
+  - first:
+      213: -35283653296000627
+    second: dusman_tip_02_72
+  - first:
+      213: 148709584034610534
+    second: dusman_tip_02_73
+  - first:
+      213: 6965137308998566747
+    second: dusman_tip_02_74
+  - first:
+      213: 6596968709137624268
+    second: dusman_tip_02_75
+  - first:
+      213: 3755455049486578745
+    second: dusman_tip_02_76
+  - first:
+      213: -8590593005986945473
+    second: dusman_tip_02_77
+  - first:
+      213: -3923147775442387160
+    second: dusman_tip_02_78
+  - first:
+      213: 9110030426501121771
+    second: dusman_tip_02_79
+  - first:
+      213: -5806906205640592844
+    second: dusman_tip_02_80
+  - first:
+      213: 550908690251427363
+    second: dusman_tip_02_81
+  - first:
+      213: -4929636655844063981
+    second: dusman_tip_02_82
+  - first:
+      213: -2556941616344366266
+    second: dusman_tip_02_83
+  - first:
+      213: -1113037832733491487
+    second: dusman_tip_02_84
+  - first:
+      213: 8178265459451513972
+    second: dusman_tip_02_85
+  - first:
+      213: 181567265445199509
+    second: dusman_tip_02_86
+  - first:
+      213: 3091256005550547508
+    second: dusman_tip_02_87
+  - first:
+      213: 606547983757825493
+    second: dusman_tip_02_88
+  - first:
+      213: 5974419148027050000
+    second: dusman_tip_02_89
+  - first:
+      213: -3789847449006040602
+    second: dusman_tip_02_90
+  - first:
+      213: -846544568252284357
+    second: dusman_tip_02_91
+  - first:
+      213: 8844893379105531435
+    second: dusman_tip_02_92
+  - first:
+      213: 3650409576284984975
+    second: dusman_tip_02_93
+  - first:
+      213: -3943616362206375067
+    second: dusman_tip_02_94
+  - first:
+      213: 1046623089950548511
+    second: dusman_tip_02_95
+  - first:
+      213: -8565167430490741744
+    second: dusman_tip_02_96
+  - first:
+      213: -2357951100962718734
+    second: dusman_tip_02_97
+  - first:
+      213: 3040982459975733175
+    second: dusman_tip_02_98
+  - first:
+      213: -1177869847030118581
+    second: dusman_tip_02_99
+  - first:
+      213: 3734270969369138587
+    second: dusman_tip_02_100
+  - first:
+      213: 9119915446666871326
+    second: dusman_tip_02_101
+  - first:
+      213: -6336630806671779578
+    second: dusman_tip_02_102
+  - first:
+      213: -4903376122008507157
+    second: dusman_tip_02_103
+  - first:
+      213: -1459613043838578003
+    second: dusman_tip_02_104
+  - first:
+      213: -5001475131827717421
+    second: dusman_tip_02_105
+  - first:
+      213: 6204852402007701451
+    second: dusman_tip_02_106
+  - first:
+      213: -7449961039781486854
+    second: dusman_tip_02_107
+  - first:
+      213: 3262737026736359039
+    second: dusman_tip_02_108
+  - first:
+      213: -3175008599444165109
+    second: dusman_tip_02_109
+  - first:
+      213: 153784565817395793
+    second: dusman_tip_02_110
+  - first:
+      213: 8766164738581583018
+    second: dusman_tip_02_111
+  - first:
+      213: 8052873295846649794
+    second: dusman_tip_02_112
+  - first:
+      213: -6086199525528089032
+    second: dusman_tip_02_113
+  - first:
+      213: 5881554124877375067
+    second: dusman_tip_02_114
+  - first:
+      213: 3456241299231616575
+    second: dusman_tip_02_115
+  - first:
+      213: -8014490048821315521
+    second: dusman_tip_02_116
+  - first:
+      213: -5520381056611350753
+    second: dusman_tip_02_117
+  - first:
+      213: -2332798221050940120
+    second: dusman_tip_02_118
+  - first:
+      213: 934270397841721900
+    second: dusman_tip_02_119
+  - first:
+      213: 7693318095879281507
+    second: dusman_tip_02_120
+  - first:
+      213: -8124612095088729226
+    second: dusman_tip_02_121
+  - first:
+      213: -7348232276261313858
+    second: dusman_tip_02_122
+  - first:
+      213: -2131298314686184761
+    second: dusman_tip_02_123
+  - first:
+      213: -6202235841696508709
+    second: dusman_tip_02_124
+  - first:
+      213: 26790027175374674
+    second: dusman_tip_02_125
+  - first:
+      213: -298235672968505242
+    second: dusman_tip_02_126
+  - first:
+      213: 6093607744728711568
+    second: dusman_tip_02_127
+  - first:
+      213: 4009569323662864841
+    second: dusman_tip_02_128
+  - first:
+      213: -715532536797124113
+    second: dusman_tip_02_129
+  - first:
+      213: 1792623769957622624
+    second: dusman_tip_02_130
+  - first:
+      213: -118503222493130012
+    second: dusman_tip_02_131
+  - first:
+      213: -9136363304528077464
+    second: dusman_tip_02_132
+  - first:
+      213: 7859904236249032645
+    second: dusman_tip_02_133
+  - first:
+      213: 6825104306324183398
+    second: dusman_tip_02_134
+  - first:
+      213: -6724506440531823553
+    second: dusman_tip_02_135
+  - first:
+      213: 8476078033730607672
+    second: dusman_tip_02_136
+  - first:
+      213: -6713490196973870122
+    second: dusman_tip_02_137
+  - first:
+      213: -7792604639795123399
+    second: dusman_tip_02_138
+  - first:
+      213: -2278584783495986154
+    second: dusman_tip_02_139
+  - first:
+      213: -5643034775723948364
+    second: dusman_tip_02_140
+  - first:
+      213: -983238535738777960
+    second: dusman_tip_02_141
+  - first:
+      213: 2122078960897732390
+    second: dusman_tip_02_142
+  - first:
+      213: -2324057467139828872
+    second: dusman_tip_02_143
+  - first:
+      213: 1273820339725881545
+    second: dusman_tip_02_144
+  - first:
+      213: 4552922229337078462
+    second: dusman_tip_02_145
+  - first:
+      213: 8535023335229382294
+    second: dusman_tip_02_146
+  - first:
+      213: -5811461540788859151
+    second: dusman_tip_02_147
+  - first:
+      213: -6736438609091734220
+    second: dusman_tip_02_148
+  - first:
+      213: -8863982333111715409
+    second: dusman_tip_02_149
+  - first:
+      213: 8640211652946922302
+    second: dusman_tip_02_150
+  - first:
+      213: -3166479384627774285
+    second: dusman_tip_02_151
+  - first:
+      213: 4702104576120767219
+    second: dusman_tip_02_152
+  - first:
+      213: -7577243389374711600
+    second: dusman_tip_02_153
+  - first:
+      213: 6504993996135847274
+    second: dusman_tip_02_154
+  - first:
+      213: -3227939759454505592
+    second: dusman_tip_02_155
+  - first:
+      213: -4543145581453354044
+    second: dusman_tip_02_156
+  - first:
+      213: -8805088392408955799
+    second: dusman_tip_02_157
+  - first:
+      213: -1352984404834110934
+    second: dusman_tip_02_158
+  - first:
+      213: 2245031519277434522
+    second: dusman_tip_02_159
+  - first:
+      213: -1924539129910401142
+    second: dusman_tip_02_160
+  - first:
+      213: -1412057487542901056
+    second: dusman_tip_02_161
+  - first:
+      213: -374205877718504728
+    second: dusman_tip_02_162
+  - first:
+      213: -316778885854728273
+    second: dusman_tip_02_163
+  - first:
+      213: -5813887879899006481
+    second: dusman_tip_02_164
+  - first:
+      213: -8681555177699136316
+    second: dusman_tip_02_165
+  - first:
+      213: 6418800620567118955
+    second: dusman_tip_02_166
+  - first:
+      213: -1790451628402829622
+    second: dusman_tip_02_167
+  - first:
+      213: -8101594602575208212
+    second: dusman_tip_02_168
+  - first:
+      213: -1913483006305520985
+    second: dusman_tip_02_169
+  - first:
+      213: -8990113222861477178
+    second: dusman_tip_02_170
+  - first:
+      213: -4737444077405020117
+    second: dusman_tip_02_171
+  - first:
+      213: -2164232699660356259
+    second: dusman_tip_02_172
+  - first:
+      213: 5613210491655163146
+    second: dusman_tip_02_173
+  - first:
+      213: 6568960014911789994
+    second: dusman_tip_02_174
+  - first:
+      213: 212876290771530427
+    second: dusman_tip_02_175
+  - first:
+      213: 7826679679305925292
+    second: dusman_tip_02_176
+  - first:
+      213: -4390704612524835018
+    second: dusman_tip_02_177
+  - first:
+      213: 8951178826442173673
+    second: dusman_tip_02_178
+  - first:
+      213: 1816037443809842115
+    second: dusman_tip_02_179
+  - first:
+      213: -1639650926020664604
+    second: dusman_tip_02_180
+  - first:
+      213: -656539969844462337
+    second: dusman_tip_02_181
+  - first:
+      213: 4266735652064766379
+    second: dusman_tip_02_182
+  - first:
+      213: -4904435671140163341
+    second: dusman_tip_02_183
+  - first:
+      213: -1091566224044770655
+    second: dusman_tip_02_184
+  - first:
+      213: -5121382695589577151
+    second: dusman_tip_02_185
+  - first:
+      213: 4111473636765048399
+    second: dusman_tip_02_186
+  - first:
+      213: -5947100311739787051
+    second: dusman_tip_02_187
+  - first:
+      213: 7250023643003142869
+    second: dusman_tip_02_188
+  - first:
+      213: 8244197429618571209
+    second: dusman_tip_02_189
+  - first:
+      213: -1526621809237857494
+    second: dusman_tip_02_190
+  - first:
+      213: -2027736672450178049
+    second: dusman_tip_02_191
+  - first:
+      213: -7770768342757845233
+    second: dusman_tip_02_192
+  - first:
+      213: 8545506239711218173
+    second: dusman_tip_02_193
+  - first:
+      213: 4107712141549849875
+    second: dusman_tip_02_194
+  - first:
+      213: -8092631977564950669
+    second: dusman_tip_02_195
+  - first:
+      213: 8458606824882516728
+    second: dusman_tip_02_196
+  - first:
+      213: 1460448746852232225
+    second: dusman_tip_02_197
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dusman_tip_02_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 2118
+        height: 1648
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0926a60102c6a8090800000000000000
+      internalID: -8031488100491697520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1154
+        width: 255
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3397c9993be6bd80800000000000000
+      internalID: -8235136235974716612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c59f1da28ed3a20800000000000000
+      internalID: 3043844193781373978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_3
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1605
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0fe5aced5d21310800000000000000
+      internalID: 1374395989156098228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1588
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f580a3aa5271950800000000000000
+      internalID: 6419641206888226684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1586
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c6c6dc76a6be5f0800000000000000
+      internalID: -726369920829592473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_6
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1591
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7f2696512398f40800000000000000
+      internalID: 5731167068349462444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1521
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682bbfc0bcd530e80800000000000000
+      internalID: -8213618168716086650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1599
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336f10ac898d7c350800000000000000
+      internalID: 6037031976249194035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_9
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1626
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f8f5615812a8d10800000000000000
+      internalID: 2128550629375709009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_10
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1602
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56793ed2a9b1f9440800000000000000
+      internalID: 4944701264884897637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_11
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1654
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bf648e899fef3e0800000000000000
+      internalID: -2017901147888092294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_12
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1600
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0b401cda5e615e0800000000000000
+      internalID: -1939110055106006813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1636
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e019df85414b0b0800000000000000
+      internalID: -5713919654782497228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_14
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1643
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ab305ef1031ab30800000000000000
+      internalID: 4296768433032510050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_15
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1578
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28284659e84820820800000000000000
+      internalID: 2883012459397153410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_16
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1628
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2df89dae704ea610800000000000000
+      internalID: 1634314627604610348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1591
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaf3dc7179a14a30800000000000000
+      internalID: 4197822632576678632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_18
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1618
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0306b2790ae4ae0800000000000000
+      internalID: -1563135449522753293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_19
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1646
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed322624ac758c2f0800000000000000
+      internalID: -952414794980121634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1621
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd29851b17b05f0800000000000000
+      internalID: -789412303164219977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_21
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1606
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7754d2b1ab1069e20800000000000000
+      internalID: 3356872471082780023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_22
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1594
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d52acc3020421ce0800000000000000
+      internalID: -1436014823974754863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1621
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f88255d64b139b40800000000000000
+      internalID: 5445726365461678322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_24
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1572
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654eb29acb8280300800000000000000
+      internalID: 218469372684657750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1657
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6701255a8f8ebf9f0800000000000000
+      internalID: -433496784487968650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_26
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1641
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8164152a076deb0800000000000000
+      internalID: -4695441719036602194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_27
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1650
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9783ec7a631665a20800000000000000
+      internalID: 3050732684961527929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1644
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2dce49b166003b0800000000000000
+      internalID: -5548322472271752507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_29
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1636
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26806230286e6e4c0800000000000000
+      internalID: -4258462951559264158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_30
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1558
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee23488a9b5027ee0800000000000000
+      internalID: -1264942250383363346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_31
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1626
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74725d87803e29e0800000000000000
+      internalID: -1644323455193942918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_32
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1617
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11a948e8f8d6cf10800000000000000
+      internalID: 2289756024125104412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_33
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1604
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b379cbf7031b570800000000000000
+      internalID: 8480612898498362196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_34
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1653
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7476d15542ae61a0800000000000000
+      internalID: -6814330767555529601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1646
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fff21bdbde328030800000000000000
+      internalID: 3495425374787141625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_36
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1642
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4703412747e3d3100800000000000000
+      internalID: 89296237468332148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1653
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83b2d61b5041b8c0800000000000000
+      internalID: -3985333435277069426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_38
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1648
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0283ca5f7316a3c0800000000000000
+      internalID: -4348766952475098609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_39
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1645
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963420f8d56299080800000000000000
+      internalID: -9180264182144941207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1641
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24d082b66c14f0c0800000000000000
+      internalID: -4542974896702958548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_41
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1625
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90395dfe26c0b5500800000000000000
+      internalID: 385915812140389129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_42
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1634
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445af73e7cc774410800000000000000
+      internalID: 1461273802062144836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_43
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1620
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ed111289c8e0150800000000000000
+      internalID: 5840760351763848771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_44
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1631
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0db3175efbe5110800000000000000
+      internalID: 1251648738623738068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_45
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1614
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80418501de494260800000000000000
+      internalID: 7082278548664303757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1602
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443facab4542c3b90800000000000000
+      internalID: -7260888552898366652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_47
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1591
+        width: 160
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5b49199bdc947b0800000000000000
+      internalID: -5239430494573775405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_48
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1560
+        width: 594
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346930930d57e2ee0800000000000000
+      internalID: -1283959306583828925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_49
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 1376
+        width: 69
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170f1690a039b86e0800000000000000
+      internalID: -1834210751906975631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_50
+      rect:
+        serializedVersion: 2
+        x: 2431
+        y: 1640
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bd2f65892f401f0800000000000000
+      internalID: -1079471274554369150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_51
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 1634
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccfd05517f90cb80800000000000000
+      internalID: -8376519997802021687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_52
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 1645
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d6fba8cb839f9d0800000000000000
+      internalID: -2740096515845427911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_53
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 1605
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58607c15ade2e0a0800000000000000
+      internalID: -6853654389501958053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_54
+      rect:
+        serializedVersion: 2
+        x: 2467
+        y: 1595
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ccd7411df338110800000000000000
+      internalID: 1261922487818374194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_55
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 1608
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2f08e205c35d6a0800000000000000
+      internalID: -6425162978298891613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_56
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 1626
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4342bc5494922f1c0800000000000000
+      internalID: -4471466085345188812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_57
+      rect:
+        serializedVersion: 2
+        x: 2479
+        y: 1630
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bff5fc363326ce50800000000000000
+      internalID: 6829184600811896759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_58
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 1644
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5636e3908fc977b0800000000000000
+      internalID: -5225917741442648486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_59
+      rect:
+        serializedVersion: 2
+        x: 2483
+        y: 1604
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f56de98ab192cb0800000000000000
+      internalID: -4888345509500657898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_60
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 1614
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9698aa42420b5a0800000000000000
+      internalID: -6507661721651811842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_61
+      rect:
+        serializedVersion: 2
+        x: 2486
+        y: 1648
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4d9d03cc4560d70800000000000000
+      internalID: 9008981340570899705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_62
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047dffef5702a9e70800000000000000
+      internalID: 9122639686353803072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_63
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1250
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c9063ee50db500800000000000000
+      internalID: 413493261454920035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_64
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 869
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1c7f055f20ee650800000000000000
+      internalID: 6263947384367595959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_65
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 425
+        width: 165
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d90f61c29f14390800000000000000
+      internalID: -7835707908889207501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_66
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 844
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e2b52333665a970800000000000000
+      internalID: 8765524619820740184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_67
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 822
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3d13b7afec8a3e0800000000000000
+      internalID: -2042154855808511012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_68
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 830
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded83e996c61c4d90800000000000000
+      internalID: -7112284669283693075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_69
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 831
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4a425e8b01f7510800000000000000
+      internalID: 1548975183143150799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_70
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 795
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c626376aaceeb93f0800000000000000
+      internalID: -892857546959527316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_71
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 796
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf39694a347f35c40800000000000000
+      internalID: 5500011439845708796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_72
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 443
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81f9ea44b5a28ff0800000000000000
+      internalID: -35283653296000627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_73
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 466
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d341b2492501200800000000000000
+      internalID: 148709584034610534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_74
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 472
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b530eaaca7329a060800000000000000
+      internalID: 6965137308998566747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_75
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 474
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccce386b6142d8b50800000000000000
+      internalID: 6596968709137624268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_76
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 350
+        width: 71
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9343892687e0e1430800000000000000
+      internalID: 3755455049486578745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_77
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 448
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36613c0d2518c880800000000000000
+      internalID: -8590593005986945473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_78
+      rect:
+        serializedVersion: 2
+        x: 2467
+        y: 437
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f746b42ed2e89c0800000000000000
+      internalID: -3923147775442387160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_79
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 378
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be68998e7645d6e70800000000000000
+      internalID: 9110030426501121771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_80
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 378
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f7c08299b96fa0800000000000000
+      internalID: -5806906205640592844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_81
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 390
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eac12f88835a700800000000000000
+      internalID: 550908690251427363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_82
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 387
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3158ba07499669bb0800000000000000
+      internalID: -4929636655844063981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_83
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 381
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643816ea52be38cd0800000000000000
+      internalID: -2556941616344366266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_84
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 394
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee795efcf1bd80f0800000000000000
+      internalID: -1113037832733491487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_85
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 378
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c4475ea190f7170800000000000000
+      internalID: 8178265459451513972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_86
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 395
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e33b7477e058200800000000000000
+      internalID: 181567265445199509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_87
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 381
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43222a875f856ea20800000000000000
+      internalID: 3091256005550547508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_88
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 396
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d55d177d24ea6800800000000000000
+      internalID: 606547983757825493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_89
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 393
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018b171bf8669e250800000000000000
+      internalID: 5974419148027050000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_90
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 388
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9131913d1c76bc0800000000000000
+      internalID: -3789847449006040602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_91
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 397
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3249ca43387044f0800000000000000
+      internalID: -846544568252284357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_92
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 378
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b262ac18aaf5fba70800000000000000
+      internalID: 8844893379105531435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_93
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 384
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86962f3b2cd8a230800000000000000
+      internalID: 3650409576284984975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_94
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 369
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563554010d57549c0800000000000000
+      internalID: -3943616362206375067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_95
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 380
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f126932b72a568e00800000000000000
+      internalID: 1046623089950548511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_96
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 368
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014aad72a99622980800000000000000
+      internalID: -8565167430490741744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_97
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 372
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb306577ffd64fd0800000000000000
+      internalID: -2357951100962718734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_98
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 370
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf0c0f7f6db33a20800000000000000
+      internalID: 3040982459975733175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_99
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 365
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4740206d9d57afe0800000000000000
+      internalID: -1177869847030118581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_100
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 367
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b951d4069abc2d330800000000000000
+      internalID: 3734270969369138587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_101
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 365
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124d2487c2709e70800000000000000
+      internalID: 9119915446666871326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_102
+      rect:
+        serializedVersion: 2
+        x: 2489
+        y: 361
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609188faad3cf08a0800000000000000
+      internalID: -6336630806671779578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_103
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 360
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becec8f6565b3fbb0800000000000000
+      internalID: -4903376122008507157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_104
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 359
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da299748ba96ebbe0800000000000000
+      internalID: -1459613043838578003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_105
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 352
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da7576ddd0379ab0800000000000000
+      internalID: -5001475131827717421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_106
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 359
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7f56982601c1650800000000000000
+      internalID: 6204852402007701451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_107
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 353
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe1359e7eb6c9890800000000000000
+      internalID: -7449961039781486854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_108
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 0
+        width: 1149
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7682220a02974d20800000000000000
+      internalID: 3262737026736359039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_109
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 352
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ee15f208a10f3d0800000000000000
+      internalID: -3175008599444165109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_110
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15acb717f3a522200800000000000000
+      internalID: 153784565817395793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_111
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 94
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4d5b5726ca7a970800000000000000
+      internalID: 8766164738581583018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_112
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf2b2cb89d81cf60800000000000000
+      internalID: 8052873295846649794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_113
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 96
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e4fb017c9798ba0800000000000000
+      internalID: -6086199525528089032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_114
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 88
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56ac84905a7f9150800000000000000
+      internalID: 5881554124877375067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_115
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 93
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e2cb2562907ff20800000000000000
+      internalID: 3456241299231616575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_116
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 80
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f383a1063cfc6c090800000000000000
+      internalID: -8014490048821315521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_117
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 1031
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1782ef5daaa363b0800000000000000
+      internalID: -5520381056611350753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_118
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825789da06c30afd0800000000000000
+      internalID: -2332798221050940120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_119
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 82
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ac4831af137fc00800000000000000
+      internalID: 934270397841721900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_120
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 86
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b18f81c0824ca60800000000000000
+      internalID: 7693318095879281507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_121
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 87
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e46678549f3f80800000000000000
+      internalID: -8124612095088729226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_122
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb262666da5d50a90800000000000000
+      internalID: -7348232276261313858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_123
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2cdb2997b1c62e0800000000000000
+      internalID: -2131298314686184761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_124
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 84
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4db72ec5b3de9a0800000000000000
+      internalID: -6202235841696508709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_125
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 86
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25faf45436d2f5000800000000000000
+      internalID: 26790027175374674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_126
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 81
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668dc5d4c347cdbf0800000000000000
+      internalID: -298235672968505242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_127
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091cf1165f7d09450800000000000000
+      internalID: 6093607744728711568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_128
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 87
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c17a376e0ad4a730800000000000000
+      internalID: 4009569323662864841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_129
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe929f6e2fae116f0800000000000000
+      internalID: -715532536797124113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_130
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063ee3032dda0e810800000000000000
+      internalID: 1792623769957622624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_131
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 82
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2de8e62fdfa5ef0800000000000000
+      internalID: -118503222493130012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_132
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d90b62bfd153180800000000000000
+      internalID: -9136363304528077464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_133
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 57
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c72632624df31d60800000000000000
+      internalID: 7859904236249032645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_134
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6691175a434a7be50800000000000000
+      internalID: 6825104306324183398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3436423501cda2a0800000000000000
+      internalID: -6724506440531823553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_136
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 64
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a1101401411a570800000000000000
+      internalID: 8476078033730607672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_137
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 49
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d32e464c34e4d2a0800000000000000
+      internalID: -6713490196973870122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_138
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b63f9fd5b1bd390800000000000000
+      internalID: -7792604639795123399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_139
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 46
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6148c1d3637d060e0800000000000000
+      internalID: -2278584783495986154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_140
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 51
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64cc105c9efa1b0800000000000000
+      internalID: -5643034775723948364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_141
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 38
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e90dbd2c5da52f0800000000000000
+      internalID: -983238535738777960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_142
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fa3a95293237d10800000000000000
+      internalID: 2122078960897732390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_143
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 44
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87359890c0a4fbfd0800000000000000
+      internalID: -2324057467139828872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_144
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 40
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0570999d48da110800000000000000
+      internalID: 1273820339725881545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_145
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 36
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebabd9925aa3f2f30800000000000000
+      internalID: 4552922229337078462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_146
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 32
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e540eb08e727670800000000000000
+      internalID: 8535023335229382294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_147
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 40
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8f63e48a895fa0800000000000000
+      internalID: -5811461540788859151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_148
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 39
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4355cd5b6cc5382a0800000000000000
+      internalID: -6736438609091734220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_149
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 40
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9b98b080fccf480800000000000000
+      internalID: -8863982333111715409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_150
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 204
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b871678b238e770800000000000000
+      internalID: 8640211652946922302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_151
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 34
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcf9a2c6c76e04d0800000000000000
+      internalID: -3166479384627774285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_152
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2ca6cf23b314140800000000000000
+      internalID: 4702104576120767219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_153
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8b4a7884938d690800000000000000
+      internalID: -7577243389374711600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_154
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 38
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65d9b51391664a50800000000000000
+      internalID: 6504993996135847274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_155
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 35
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885ba5124ed0433d0800000000000000
+      internalID: -3227939759454505592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_156
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 34
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb569e0a2183f0c0800000000000000
+      internalID: -4543145581453354044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_157
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9648c8a22ca0ec580800000000000000
+      internalID: -8805088392408955799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_158
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 34
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22383b2adb393de0800000000000000
+      internalID: -1352984404834110934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_159
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a964618a544f72f10800000000000000
+      internalID: 2245031519277434522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_160
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87e955abd9aa45e0800000000000000
+      internalID: -1924539129910401142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_161
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 37
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6239c423d576ce0800000000000000
+      internalID: -1412057487542901056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_162
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 34
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa9b1acbd8ecaf0800000000000000
+      internalID: -374205877718504728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_163
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 35
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafe84c18439a9bf0800000000000000
+      internalID: -316778885854728273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_164
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 40
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9bbaac6cbe05fa0800000000000000
+      internalID: -5813887879899006481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_165
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc2a4f009be48780800000000000000
+      internalID: -8681555177699136316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_166
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64c5f8f729241950800000000000000
+      internalID: 6418800620567118955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_167
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 25
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6978deab90727e0800000000000000
+      internalID: -1790451628402829622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_168
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 38
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0684f02aa519f80800000000000000
+      internalID: -8101594602575208212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_169
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 30
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2b9650851f175e0800000000000000
+      internalID: -1913483006305520985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_170
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 34
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6caacccc7a3bc3380800000000000000
+      internalID: -8990113222861477178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_171
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 42
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20eefe26b7314eb0800000000000000
+      internalID: -4737444077405020117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_172
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55b57583d917f1e0800000000000000
+      internalID: -2164232699660356259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_173
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d0a9cb33126ed40800000000000000
+      internalID: 5613210491655163146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_174
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 25
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabdf886452a92b50800000000000000
+      internalID: 6568960014911789994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_175
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 30
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb23a8ccbd944f200800000000000000
+      internalID: 212876290771530427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_176
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 26
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca24cc763b3fd9c60800000000000000
+      internalID: 7826679679305925292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_177
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 0
+        width: 87
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fb9c8fa651113c0800000000000000
+      internalID: -4390704612524835018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_178
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 32
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec651f97b9f83c70800000000000000
+      internalID: 8951178826442173673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_179
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c31811fe6cd33910800000000000000
+      internalID: 1816037443809842115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_180
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2e5e68b2ace39e0800000000000000
+      internalID: -1639650926020664604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_181
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 26
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc339c306083e6f0800000000000000
+      internalID: -656539969844462337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_182
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 16
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9a0db287d763b30800000000000000
+      internalID: 4266735652064766379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_183
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0afededb1ffebb0800000000000000
+      internalID: -4904435671140163341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_184
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 20
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa3ff67d4af9d0f0800000000000000
+      internalID: -1091566224044770655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_185
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14efc8692913de8b0800000000000000
+      internalID: -5121382695589577151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_186
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e93c63d73ee0930800000000000000
+      internalID: 4111473636765048399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_187
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 16
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8922b86c7a77da0800000000000000
+      internalID: -5947100311739787051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_188
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 14
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2c26e47124d9460800000000000000
+      internalID: 7250023643003142869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_189
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c77a92f1e5496270800000000000000
+      internalID: 8244197429618571209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_190
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 8
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b630a8d8950dae0800000000000000
+      internalID: -1526621809237857494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_191
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff313946d380cd3e0800000000000000
+      internalID: -2027736672450178049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_192
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0751121d5fa82490800000000000000
+      internalID: -7770768342757845233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_193
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df90fd326acb79670800000000000000
+      internalID: 8545506239711218173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_194
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 8
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d43acdd66810930800000000000000
+      internalID: 4107712141549849875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_195
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f264fc71231bf80800000000000000
+      internalID: -8092631977564950669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_196
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f231d37712036570800000000000000
+      internalID: 8458606824882516728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dusman_tip_02_197
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12caac0c56e844410800000000000000
+      internalID: 1460448746852232225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dusman_tip_02_0: -8031488100491697520
+      dusman_tip_02_1: -8235136235974716612
+      dusman_tip_02_10: 4944701264884897637
+      dusman_tip_02_100: 3734270969369138587
+      dusman_tip_02_101: 9119915446666871326
+      dusman_tip_02_102: -6336630806671779578
+      dusman_tip_02_103: -4903376122008507157
+      dusman_tip_02_104: -1459613043838578003
+      dusman_tip_02_105: -5001475131827717421
+      dusman_tip_02_106: 6204852402007701451
+      dusman_tip_02_107: -7449961039781486854
+      dusman_tip_02_108: 3262737026736359039
+      dusman_tip_02_109: -3175008599444165109
+      dusman_tip_02_11: -2017901147888092294
+      dusman_tip_02_110: 153784565817395793
+      dusman_tip_02_111: 8766164738581583018
+      dusman_tip_02_112: 8052873295846649794
+      dusman_tip_02_113: -6086199525528089032
+      dusman_tip_02_114: 5881554124877375067
+      dusman_tip_02_115: 3456241299231616575
+      dusman_tip_02_116: -8014490048821315521
+      dusman_tip_02_117: -5520381056611350753
+      dusman_tip_02_118: -2332798221050940120
+      dusman_tip_02_119: 934270397841721900
+      dusman_tip_02_12: -1939110055106006813
+      dusman_tip_02_120: 7693318095879281507
+      dusman_tip_02_121: -8124612095088729226
+      dusman_tip_02_122: -7348232276261313858
+      dusman_tip_02_123: -2131298314686184761
+      dusman_tip_02_124: -6202235841696508709
+      dusman_tip_02_125: 26790027175374674
+      dusman_tip_02_126: -298235672968505242
+      dusman_tip_02_127: 6093607744728711568
+      dusman_tip_02_128: 4009569323662864841
+      dusman_tip_02_129: -715532536797124113
+      dusman_tip_02_13: -5713919654782497228
+      dusman_tip_02_130: 1792623769957622624
+      dusman_tip_02_131: -118503222493130012
+      dusman_tip_02_132: -9136363304528077464
+      dusman_tip_02_133: 7859904236249032645
+      dusman_tip_02_134: 6825104306324183398
+      dusman_tip_02_135: -6724506440531823553
+      dusman_tip_02_136: 8476078033730607672
+      dusman_tip_02_137: -6713490196973870122
+      dusman_tip_02_138: -7792604639795123399
+      dusman_tip_02_139: -2278584783495986154
+      dusman_tip_02_14: 4296768433032510050
+      dusman_tip_02_140: -5643034775723948364
+      dusman_tip_02_141: -983238535738777960
+      dusman_tip_02_142: 2122078960897732390
+      dusman_tip_02_143: -2324057467139828872
+      dusman_tip_02_144: 1273820339725881545
+      dusman_tip_02_145: 4552922229337078462
+      dusman_tip_02_146: 8535023335229382294
+      dusman_tip_02_147: -5811461540788859151
+      dusman_tip_02_148: -6736438609091734220
+      dusman_tip_02_149: -8863982333111715409
+      dusman_tip_02_15: 2883012459397153410
+      dusman_tip_02_150: 8640211652946922302
+      dusman_tip_02_151: -3166479384627774285
+      dusman_tip_02_152: 4702104576120767219
+      dusman_tip_02_153: -7577243389374711600
+      dusman_tip_02_154: 6504993996135847274
+      dusman_tip_02_155: -3227939759454505592
+      dusman_tip_02_156: -4543145581453354044
+      dusman_tip_02_157: -8805088392408955799
+      dusman_tip_02_158: -1352984404834110934
+      dusman_tip_02_159: 2245031519277434522
+      dusman_tip_02_16: 1634314627604610348
+      dusman_tip_02_160: -1924539129910401142
+      dusman_tip_02_161: -1412057487542901056
+      dusman_tip_02_162: -374205877718504728
+      dusman_tip_02_163: -316778885854728273
+      dusman_tip_02_164: -5813887879899006481
+      dusman_tip_02_165: -8681555177699136316
+      dusman_tip_02_166: 6418800620567118955
+      dusman_tip_02_167: -1790451628402829622
+      dusman_tip_02_168: -8101594602575208212
+      dusman_tip_02_169: -1913483006305520985
+      dusman_tip_02_17: 4197822632576678632
+      dusman_tip_02_170: -8990113222861477178
+      dusman_tip_02_171: -4737444077405020117
+      dusman_tip_02_172: -2164232699660356259
+      dusman_tip_02_173: 5613210491655163146
+      dusman_tip_02_174: 6568960014911789994
+      dusman_tip_02_175: 212876290771530427
+      dusman_tip_02_176: 7826679679305925292
+      dusman_tip_02_177: -4390704612524835018
+      dusman_tip_02_178: 8951178826442173673
+      dusman_tip_02_179: 1816037443809842115
+      dusman_tip_02_18: -1563135449522753293
+      dusman_tip_02_180: -1639650926020664604
+      dusman_tip_02_181: -656539969844462337
+      dusman_tip_02_182: 4266735652064766379
+      dusman_tip_02_183: -4904435671140163341
+      dusman_tip_02_184: -1091566224044770655
+      dusman_tip_02_185: -5121382695589577151
+      dusman_tip_02_186: 4111473636765048399
+      dusman_tip_02_187: -5947100311739787051
+      dusman_tip_02_188: 7250023643003142869
+      dusman_tip_02_189: 8244197429618571209
+      dusman_tip_02_19: -952414794980121634
+      dusman_tip_02_190: -1526621809237857494
+      dusman_tip_02_191: -2027736672450178049
+      dusman_tip_02_192: -7770768342757845233
+      dusman_tip_02_193: 8545506239711218173
+      dusman_tip_02_194: 4107712141549849875
+      dusman_tip_02_195: -8092631977564950669
+      dusman_tip_02_196: 8458606824882516728
+      dusman_tip_02_197: 1460448746852232225
+      dusman_tip_02_2: 3043844193781373978
+      dusman_tip_02_20: -789412303164219977
+      dusman_tip_02_21: 3356872471082780023
+      dusman_tip_02_22: -1436014823974754863
+      dusman_tip_02_23: 5445726365461678322
+      dusman_tip_02_24: 218469372684657750
+      dusman_tip_02_25: -433496784487968650
+      dusman_tip_02_26: -4695441719036602194
+      dusman_tip_02_27: 3050732684961527929
+      dusman_tip_02_28: -5548322472271752507
+      dusman_tip_02_29: -4258462951559264158
+      dusman_tip_02_3: 1374395989156098228
+      dusman_tip_02_30: -1264942250383363346
+      dusman_tip_02_31: -1644323455193942918
+      dusman_tip_02_32: 2289756024125104412
+      dusman_tip_02_33: 8480612898498362196
+      dusman_tip_02_34: -6814330767555529601
+      dusman_tip_02_35: 3495425374787141625
+      dusman_tip_02_36: 89296237468332148
+      dusman_tip_02_37: -3985333435277069426
+      dusman_tip_02_38: -4348766952475098609
+      dusman_tip_02_39: -9180264182144941207
+      dusman_tip_02_4: 6419641206888226684
+      dusman_tip_02_40: -4542974896702958548
+      dusman_tip_02_41: 385915812140389129
+      dusman_tip_02_42: 1461273802062144836
+      dusman_tip_02_43: 5840760351763848771
+      dusman_tip_02_44: 1251648738623738068
+      dusman_tip_02_45: 7082278548664303757
+      dusman_tip_02_46: -7260888552898366652
+      dusman_tip_02_47: -5239430494573775405
+      dusman_tip_02_48: -1283959306583828925
+      dusman_tip_02_49: -1834210751906975631
+      dusman_tip_02_5: -726369920829592473
+      dusman_tip_02_50: -1079471274554369150
+      dusman_tip_02_51: -8376519997802021687
+      dusman_tip_02_52: -2740096515845427911
+      dusman_tip_02_53: -6853654389501958053
+      dusman_tip_02_54: 1261922487818374194
+      dusman_tip_02_55: -6425162978298891613
+      dusman_tip_02_56: -4471466085345188812
+      dusman_tip_02_57: 6829184600811896759
+      dusman_tip_02_58: -5225917741442648486
+      dusman_tip_02_59: -4888345509500657898
+      dusman_tip_02_6: 5731167068349462444
+      dusman_tip_02_60: -6507661721651811842
+      dusman_tip_02_61: 9008981340570899705
+      dusman_tip_02_62: 9122639686353803072
+      dusman_tip_02_63: 413493261454920035
+      dusman_tip_02_64: 6263947384367595959
+      dusman_tip_02_65: -7835707908889207501
+      dusman_tip_02_66: 8765524619820740184
+      dusman_tip_02_67: -2042154855808511012
+      dusman_tip_02_68: -7112284669283693075
+      dusman_tip_02_69: 1548975183143150799
+      dusman_tip_02_7: -8213618168716086650
+      dusman_tip_02_70: -892857546959527316
+      dusman_tip_02_71: 5500011439845708796
+      dusman_tip_02_72: -35283653296000627
+      dusman_tip_02_73: 148709584034610534
+      dusman_tip_02_74: 6965137308998566747
+      dusman_tip_02_75: 6596968709137624268
+      dusman_tip_02_76: 3755455049486578745
+      dusman_tip_02_77: -8590593005986945473
+      dusman_tip_02_78: -3923147775442387160
+      dusman_tip_02_79: 9110030426501121771
+      dusman_tip_02_8: 6037031976249194035
+      dusman_tip_02_80: -5806906205640592844
+      dusman_tip_02_81: 550908690251427363
+      dusman_tip_02_82: -4929636655844063981
+      dusman_tip_02_83: -2556941616344366266
+      dusman_tip_02_84: -1113037832733491487
+      dusman_tip_02_85: 8178265459451513972
+      dusman_tip_02_86: 181567265445199509
+      dusman_tip_02_87: 3091256005550547508
+      dusman_tip_02_88: 606547983757825493
+      dusman_tip_02_89: 5974419148027050000
+      dusman_tip_02_9: 2128550629375709009
+      dusman_tip_02_90: -3789847449006040602
+      dusman_tip_02_91: -846544568252284357
+      dusman_tip_02_92: 8844893379105531435
+      dusman_tip_02_93: 3650409576284984975
+      dusman_tip_02_94: -3943616362206375067
+      dusman_tip_02_95: 1046623089950548511
+      dusman_tip_02_96: -8565167430490741744
+      dusman_tip_02_97: -2357951100962718734
+      dusman_tip_02_98: 3040982459975733175
+      dusman_tip_02_99: -1177869847030118581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
